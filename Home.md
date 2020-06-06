@@ -1,4 +1,4 @@
-# Table of contentshttps://github.com/oonqt/MBCord/wiki/_new
+# Table of contents
 
 #### Although setup may be quite straightforward, it is recommended to read through the guide completely to answer any common questions.
 
