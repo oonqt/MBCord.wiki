@@ -12,4 +12,4 @@ By default, MBCord is configured for use with Emby. If you would like to switch 
 
 Fill out the server details and your login credentials, and hit save! That's it, you're done!
 
-[Next Page (Additional Options)](https://github.com/oonqt/MBCord/wiki/Additional-Features)
+[Next Page (Additional Options)](https://github.com/oonqt/MBCord/wiki/Additional-Options)
