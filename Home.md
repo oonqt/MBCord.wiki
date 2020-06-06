@@ -3,7 +3,7 @@
 #### Although setup may be quite straightforward, it is recommended to read through the guide completely to answer any common questions.
 
 * [Initial Setup](https://github.com/oonqt/MBCord/wiki/Initial-Setup)
-* [Additional Features](https://github.com/oonqt/MBCord/wiki/Additional-Features)
+* [Additional Options](https://github.com/oonqt/MBCord/wiki/Additional-Features)
 * [Reporting Issues](https://github.com/oonqt/MBCord/wiki/Reporting-Issues)
 
 
