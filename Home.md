@@ -4,3 +4,6 @@
 
 * [Initial Setup](https://github.com/oonqt/MBCord/wiki/Initial-Setup)
 * [Additional Features](https://github.com/oonqt/MBCord/wiki/Additional-Features)
+
+
+###### _Disclaimer: absolutely ZERO analytics/logs are collected_
