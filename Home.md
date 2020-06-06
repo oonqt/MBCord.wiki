@@ -6,4 +6,4 @@
 * [Additional Features](https://github.com/oonqt/MBCord/wiki/Additional-Features)
 
 
-###### _Disclaimer: absolutely ZERO analytics/logs are collected_
+###### _Disclaimer: absolutely ZERO analytics/logs are collected by this software_
