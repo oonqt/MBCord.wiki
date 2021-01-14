@@ -26,7 +26,7 @@ Clicking this will force check the GitHub for updates. By default, MBCord checks
 This dictates how verbose the logs will be, with debug being the most, and error being the least. By default, this is kept at info. Unless you are instructed to enable debug logging for troubleshooting purposes, it is highly recommended to leave it set to "info" or lower.
 
 ### Show Logs
-This will open up the logs directory inside of your operating system's file browser.
+This will open up the logs directory inside of your operating system's file browser. Username & password are scrubbed from logs, however remote session IP addresses are not. You may want to manually remove these if you don't want them out in the public. This note will be removed once IPs are scrubbed from the logs in the next release.
 
 ## Reset App
 This will reset the app to how it came when you first ran it. This will wipe all configuration, credentials, etc.
