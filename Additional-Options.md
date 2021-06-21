@@ -3,7 +3,7 @@
 Upon completing the setup and hitting save, MBCord will be minimized to your system tray. 
 Additional options can be accessed by right clicking (windows) or left clicking (macOS)
 
-![Tray Options](https://i.memester.xyz/u/aahx.png)
+![Tray Options](https://i.memester.xyz/u/9bmi.png)
 
 ## We'll now go through each option one-by-one and explain what they do
 
