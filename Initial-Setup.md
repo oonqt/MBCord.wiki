@@ -4,17 +4,13 @@ MBCord is designed to be ran on the SAME computer as your Discord Desktop Client
 ### Setup:
 Upon the first startup of the app, you will be brought to a window containing any servers that were automatically discovered. If no servers are found, this dialog will not appear.
 
-![Server Discovery Modal](https://i.memester.xyz/u/hd0.png)
+![Server Discovery Modal](https://i.memester.xyz/u/d86u.png)
 
 Select your server, then click enter. If your server is not found for one reason or another, maybe it's a remote server, click "I don't see mine" to manually enter your server address.
 
 After finishing this, you will be brought to the main configuration page.
 
-![Configuration Window](https://i.memester.xyz/u/38r.png)
-
-By default, MBCord is configured for use with Emby. If you would like to switch to Jellyfin mode, click the text in the bottom left of the configuration window.
-
-![Switching Modes](https://i.memester.xyz/u/hut.gif)
+![Configuration Window](https://i.memester.xyz/u/rzwc.png)
 
 Fill out the server details and your login credentials, and hit save!
 
